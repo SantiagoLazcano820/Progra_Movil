@@ -1,5 +1,7 @@
 package com.ucb.app.di
 
+import com.ucb.app.fakestore.data.datasource.FakeStoreRemoteDatasource
+import com.ucb.app.fakestore.data.service.FakeStoreService
 import com.ucb.app.github.data.datasource.GithubRemoteDataSource
 import com.ucb.app.github.data.repository.GithubRepositoryImpl
 import com.ucb.app.github.data.service.GitHubApiService
@@ -17,5 +19,6 @@ val dataModule = module {
     singleOf(::GithubRepositoryImpl).bind<GithubRepository>()
     singleOf(::MovieRepositoryImpl).bind<MovieRepository>()
     singleOf(::MovieService).bind<MovieRemoteDatasource>()
+    singleOf(::FakeStoreService).bind<FakeStoreRemoteDatasource>()
 
 }
