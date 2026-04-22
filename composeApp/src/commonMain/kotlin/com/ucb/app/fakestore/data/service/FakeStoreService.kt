@@ -22,11 +22,20 @@ class FakeStoreService : FakeStoreRemoteDatasource {
         }
     }
 
+//    override suspend fun getList(): List<FakeStoreDto> {
+//        val response = client.get("https://fakestoreapi.com/products")
+//        try {
+//            val body: List<FakeStoreDto> = response.body()
+//            return body
+//        } catch (e: Exception) {
+//            throw e
+//        }
+//    }
     override suspend fun getList(): List<FakeStoreDto> {
+        // Usando el formato de GitHub: llamada directa y casteo con .body<T>()
         val response = client.get("https://fakestoreapi.com/products")
-        try {
-            val body: List<FakeStoreDto> = response.body()
-            return body
+        return try {
+            response.body<List<FakeStoreDto>>()
         } catch (e: Exception) {
             throw e
         }

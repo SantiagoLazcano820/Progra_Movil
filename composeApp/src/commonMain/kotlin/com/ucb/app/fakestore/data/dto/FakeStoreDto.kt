@@ -10,7 +10,7 @@ data class FakeStoreDto (
     val description: String,
     val category: String,
     val image: String,
-    val rating: RatingDto
+    val rating: RatingDto? = null
 )
 @Serializable
 data class RatingDto (

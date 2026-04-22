@@ -29,7 +29,7 @@ import androidx.compose.ui.unit.sp
 import com.ucb.app.collections.presentation.composable.CollectionView
 import kotlinproject.composeapp.generated.resources.Res
 import kotlinproject.composeapp.generated.resources.children
-import kotlinproject.composeapp.generated.resources.explore
+//import kotlinproject.composeapp.generated.resources.explore
 import kotlinproject.composeapp.generated.resources.icon_cart
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
@@ -46,7 +46,7 @@ fun CollectionScreen( modifier: Modifier = Modifier) {
             Column(
                 modifier = Modifier.weight(1f)
             ) {
-                Text(stringResource(Res.string.explore), fontSize = 34.sp)
+                //ext(stringResource(Res.string.explore), fontSize = 34.sp)
                 Text("Collections", fontSize = 34.sp, fontWeight = FontWeight.Bold)
             }
             Icon(

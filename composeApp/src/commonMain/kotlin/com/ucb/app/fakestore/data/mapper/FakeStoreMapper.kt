@@ -4,7 +4,6 @@ import com.ucb.app.fakestore.data.dto.FakeStoreDto
 import com.ucb.app.fakestore.data.dto.RatingDto
 import com.ucb.app.fakestore.domain.model.RatingModel
 import com.ucb.app.fakestore.domain.model.StoreModel
-import kotlin.String
 
 fun FakeStoreDto.toModel() = StoreModel (
     id = id,
@@ -13,7 +12,7 @@ fun FakeStoreDto.toModel() = StoreModel (
     description = description,
     category = category,
     image = image,
-    rating = rating.toModel()
+    rating = rating?.toModel() ?: RatingModel(rate = 0.0, count = 0)
 )
 
 fun RatingDto.toModel() = RatingModel(

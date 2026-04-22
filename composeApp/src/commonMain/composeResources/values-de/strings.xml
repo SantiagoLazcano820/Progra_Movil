@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ Loco xml export: Android strings
+ Project: Portfolio
+ Locale: de-DE, German (Germany)
+ Exported by: Santiago Lazcano
+ Exported at: Wed, 22 Apr 2026 01:57:46 -0400
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="addFunds">Geld Hinzufügen</string>
+    <string name="label_holdings">Bestände</string>
+</resources>

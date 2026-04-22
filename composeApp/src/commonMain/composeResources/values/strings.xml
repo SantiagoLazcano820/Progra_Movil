@@ -11,4 +11,6 @@
     <string name="github_find">Find</string>
     <string name="github_title">Find your Github Avatar</string>
     <string name="github_text_hint">GitHub username</string>
+    <string name="addFunds">Add Funds</string>
+    <string name="label_holdings">Holdings</string>
 </resources>

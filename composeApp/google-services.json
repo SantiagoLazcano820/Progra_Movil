@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951411852761",
+    "project_id": "mobileucb-ee672",
+    "storage_bucket": "mobileucb-ee672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951411852761:android:79886ee6f566a46e74c5c8",
+        "android_client_info": {
+          "package_name": "com.ucb.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxrEUH9toUp3fBdE_Qv8Ebu2qg0FfgW7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
